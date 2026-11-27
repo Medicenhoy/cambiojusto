@@ -45,11 +45,11 @@ async function handleConvert(event) {
   resultElement.textContent = "";
 
   try {
-    const rate = await service.getLatestRate(from, to);
-    const converted = amount * rate;
+    const rateData = await service.getLatestRate(from, to);
+    const converted = amount * rateData.rate;
 
     resultElement.textContent = formatCurrency(converted, to);
-    setStatus(`1 ${from} = ${rate} ${to}`);
+    setStatus(`1 ${from} = ${rateData.rate} ${to} · rate from ${rateData.date}`);
   } catch (error) {
     setStatus("Could not fetch the rate. Check your connection and try again.", true);
     console.error(error);
