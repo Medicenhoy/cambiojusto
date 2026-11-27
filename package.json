@@ -1,0 +1,18 @@
+{
+  "name": "cambiojusto",
+  "version": "1.0.0",
+  "description": "Currency converter with 30-day trend for cross-border shoppers",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build --emptyOutDir",
+    "preview": "vite preview",
+    "lint": "eslint src/**/*.js src/**/*.mjs"
+  },
+  "author": "Eloy Martinez Cabello",
+  "license": "ISC",
+  "devDependencies": {
+    "eslint": "^8.56.0",
+    "vite": "^5.4.21"
+  }
+}

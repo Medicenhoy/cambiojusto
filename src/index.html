@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Convert prices between currencies and see how the rate has moved over the last 30 days." />
+  <title>CambioJusto | Is today a good day to buy?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css" />
+  <script type="module" src="./js/main.js"></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <h1 class="logo">Cambio<span>Justo</span></h1>
+  </header>
+
+  <main>
+    <section class="converter">
+      <h2>Is today a good day to buy?</h2>
+
+      <form id="converter-form" class="converter__form">
+        <div class="field">
+          <label for="amount">Amount</label>
+          <input type="number" id="amount" name="amount" value="100" min="0" step="0.01" required />
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="from">From</label>
+            <select id="from" name="from" required></select>
+          </div>
+
+          <div class="field">
+            <label for="to">To</label>
+            <select id="to" name="to" required></select>
+          </div>
+        </div>
+
+        <button type="submit" id="convert">Convert</button>
+      </form>
+
+      <output id="result" class="result" aria-live="polite"></output>
+      <p id="status" class="status" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Rates from the European Central Bank via Frankfurter. WDD 330 &mdash; BYU-Idaho.</p>
+  </footer>
+</body>
+
+</html>
