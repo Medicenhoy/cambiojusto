@@ -153,3 +153,98 @@ button:hover {
     font-size: 2rem;
   }
 }
+
+/* ===== Trend section ===== */
+
+.trend {
+  margin-top: 2.5rem;
+  max-width: 640px;
+}
+
+.trend h3 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  margin-bottom: 0.75rem;
+}
+
+.verdict {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+}
+
+.verdict__icon {
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.verdict__label {
+  font-weight: 600;
+}
+
+.verdict__detail {
+  font-size: 0.875rem;
+  opacity: 0.85;
+}
+
+.verdict--good {
+  background-color: #e3f0ea;
+  color: #0b5c43;
+}
+
+.verdict--bad {
+  background-color: #faeaec;
+  color: #9c3443;
+}
+
+.verdict--neutral {
+  background-color: #eceae4;
+  color: #4a4945;
+}
+
+.chart-wrapper {
+  background-color: white;
+  border: 1px solid #e2dfd8;
+  border-radius: var(--radius);
+  padding: 0.5rem;
+}
+
+.chart {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.chart__line {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.chart__average {
+  stroke: #b4b1a9;
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+}
+
+.chart__marker {
+  fill: var(--accent);
+  stroke: white;
+  stroke-width: 2;
+}
+
+.chart__label {
+  font-family: var(--font-body);
+  font-size: 11px;
+  fill: #6b6a65;
+}
+
+.chart__label--avg {
+  fill: #8f8d86;
+}
